@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 70px 50px;
+    min-height: 450px;
+}
+
+.intro {
+    width: 55%;
+}
+
+.intro h2 {
+    font-size: 38px;
+    color: #14213d;
+    margin-bottom: 15px;
+}
+
+.intro h3 {
+    color: #fca311;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.photo img {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #14213d;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #14213d;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #fca311;
+}
+
+.contact {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.contact h2 {
+    color: #14213d;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.about {
+    background-color: #f4f4f4;
+    padding: 40px 80px;
+}
+
+.about h1 {
+    color: #14213d;
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about h2 {
+    color: #fca311;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about ul {
+    margin-left: 30px;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.about li {
+    padding: 3px;
+}
